@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: clientapp
+  cloud:
+    config:
+      uri: http://localhost:8888
+  config:
+    import: optional:configserver:http://localhost:8888
+
+logging:
+  level:
+    org.springframework.cloud: DEBUG
+
+server:
+  port: 8080
